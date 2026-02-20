@@ -1,1 +1,1 @@
-echo "hello world";
+<?php echo "Hallo Welt"; ?>
