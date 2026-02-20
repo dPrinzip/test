@@ -1,1 +1,1 @@
-<?php echo "Hallo Welt"; ?>
+<?php echo "Hallo Weltenmenschen"; ?>
